@@ -1,0 +1,4 @@
+// weird code
+console.log('🚀💥🌀');
+const x = () => { return Math.random() > 0.5 ? 'yes' : 'no'; };
+console.log(x());
